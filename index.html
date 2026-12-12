@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text To Study</title>
+</head>
+<body>
+  <div id="progress"></div>
+
+  <header>
+    <button class="icon" id="menu" title="Library">☰</button>
+    <div class="title" id="title">Text To Study</div>
+    <select id="language" title="Language">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी · Hindi</option>
+      <option value="ur">اردو · Urdu</option>
+    </select>
+    <button class="icon" id="gear" title="Settings">⚙</button>
+  </header>
+
+  <div id="scrim"></div>
+
+  <aside id="drawer">
+    <button class="add" id="add">+ Add documents</button>
+    <input id="file" type="file" multiple hidden accept=".pdf,.ppt,.pptx,.doc,.docx,.txt">
+    <h4>Documents</h4>
+    <div id="docs"></div>
+    <h4>Topics</h4>
+    <div id="topics"></div>
+    <footer>Text To Study<br>By Aayush Maurya</footer>
+  </aside>
+
+  <div class="pop" id="pop">
+    <div><label>Voice</label><span class="seg"><button id="gender-f">Female</button><button id="gender-m">Male</button></span></div>
+    <div><label>Volume</label><input id="volume" type="range" min="0" max="1" step="0.05"></div>
+    <div><label>Text size</label><span class="seg"><button id="font-down">A−</button><button id="font-up">A+</button></span></div>
+    <div><label>Play next topic automatically</label><input id="auto-next" type="checkbox"></div>
+  </div>
+
+  <article id="article"></article>
+  <div id="toast" hidden></div>
+
+  <nav class="player">
+    <button class="icon" id="prev" title="Previous topic">⏮</button>
+    <button class="icon" id="restart" title="Restart topic">↺</button>
+    <button class="play" id="play">▶</button>
+    <button class="icon" id="next" title="Next topic">⏭</button>
+    <button class="icon" id="speed" title="Speed">1×</button>
+    <small id="count"></small>
+  </nav>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
